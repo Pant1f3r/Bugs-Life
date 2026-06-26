@@ -1,0 +1,13 @@
+{
+  "name": "bugs-life",
+  "version": "0.10.0",
+  "private": true,
+  "description": "Bugs-Life — an interactive 3D game that teaches debugging, from elementary to expert. By KR0M3D1A Digital ARC.",
+  "author": "KR0M3D1A Digital ARC <ecc@cyberfaq.net>",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["education", "debugging", "stem", "computer-science", "game", "threejs", "edtech"],
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "deploy": "vercel --prod"
+  }
+}
